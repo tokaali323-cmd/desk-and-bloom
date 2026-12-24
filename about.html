@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About us | Desk & Bloom</title>
+  <meta name="description" content="Learn how Desk & Bloom started, what we care about and answers to common questions.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="index.html">Desk &amp; Bloom</a>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container section">
+      <h1>About us</h1>
+      <div class="detail">
+        <img src="images/about.webp" alt="Shelves holding notebooks, pencil cups and potted plants" width="800" height="600">
+        <div>
+          <p>Desk &amp; Bloom began with a simple problem: good stationery was either expensive or wore out before finals.</p>
+          <p>We choose a small range of useful items, test them during real study weeks and keep only what lasts.</p>
+          <h2>What we care about</h2>
+          <ul>
+            <li>Honest prices</li>
+            <li>Paper that does not bleed through</li>
+            <li>Less plastic in our packaging</li>
+          </ul>
+        </div>
+      </div>
+      <h2>Frequently asked questions</h2>
+        <div class="faq-item">
+          <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="a1">How long does delivery take?</button></h3>
+          <div class="faq-answer" id="a1" hidden><p>Two to four working days inside Egypt.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="a2">Can I return a product?</button></h3>
+          <div class="faq-answer" id="a2" hidden><p>Yes. Unused items can be returned within 14 days.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="a3">How can I pay?</button></h3>
+          <div class="faq-answer" id="a3" hidden><p>Cash on delivery.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="a4">Is delivery free?</button></h3>
+          <div class="faq-answer" id="a4" hidden><p>It is free for orders of 500 EGP or more, otherwise it costs 50 EGP.</p></div>
+        </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo">Desk &amp; Bloom</p>
+        <p>Stationery that makes studying feel a little calmer.</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; 2026 Desk &amp; Bloom. A student project, not a real shop.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desk & Bloom | Stationery for calm studying</title>
+  <meta name="description" content="Shop notebooks, pens and desk accessories picked for students at Desk & Bloom.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="index.html">Desk &amp; Bloom</a>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Make your desk a place you like to sit at</h1>
+          <p>Notebooks, pens and small desk things chosen for long study nights and busy semesters.</p>
+          <a class="button" href="products.html">Shop all products</a>
+        </div>
+        <img src="images/hero.webp" alt="A tidy desk with a notebook, a mug of pencils, a lamp and a small plant" width="800" height="600">
+      </div>
+    </section>
+
+    <section class="container section">
+      <h2>Student favourites</h2>
+      <div class="product-grid" id="featured"></div>
+    </section>
+
+    <section class="container section">
+      <h2>Why shop with us</h2>
+      <div class="info-grid">
+        <article class="card info"><h3>Fair prices</h3><p>Everything is priced for a student budget, starting at 45 EGP.</p></article>
+        <article class="card info"><h3>Tested by students</h3><p>We only stock items that survive a full term in a backpack.</p></article>
+        <article class="card info"><h3>Free delivery</h3><p>Orders of 500 EGP or more are delivered free. Smaller orders cost 50 EGP.</p></article>
+      </div>
+      <h2>Our shop in numbers</h2>
+      <div class="info-grid stats">
+        <p><strong data-counter="8">8</strong> products</p>
+        <p><strong data-counter="3">3</strong> categories</p>
+        <p><strong data-counter="14">14</strong> day returns</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo">Desk &amp; Bloom</p>
+        <p>Stationery that makes studying feel a little calmer.</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; 2026 Desk &amp; Bloom. A student project, not a real shop.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

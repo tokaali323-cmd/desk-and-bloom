@@ -1,0 +1,27 @@
+// All products of the shop. To add a product, add one more object here.
+const PRODUCTS = [
+  { id: "notebook", name: "Dotted Notebook", category: "Notebooks", price: 120,
+    description: "A hardcover notebook with dotted pages for notes, diagrams and plans.",
+    specs: "A5 size, 192 pages, 100 gsm paper.", alt: "Green hardcover notebook with an elastic band" },
+  { id: "planner", name: "Weekly Planner", category: "Notebooks", price: 95,
+    description: "Plan your lectures, deadlines and study hours one week at a time.",
+    specs: "A5 size, 52 undated weeks.", alt: "Spiral weekly planner with a grid of days" },
+  { id: "sticky", name: "Sticky Notes Set", category: "Notebooks", price: 45,
+    description: "Three colors of sticky notes for marking pages and quick reminders.",
+    specs: "76 x 76 mm, 3 pads of 100 sheets.", alt: "Three stacked pads of colored sticky notes" },
+  { id: "pens", name: "Gel Pen Set", category: "Writing", price: 85,
+    description: "Smooth gel pens that dry quickly, so your notes do not smudge.",
+    specs: "Pack of 4, 0.5 mm tip.", alt: "Four gel pens in different colors" },
+  { id: "pencils", name: "Pencil and Eraser Kit", category: "Writing", price: 60,
+    description: "Everything you need for sketches and exam answers.",
+    specs: "3 HB pencils, 1 eraser.", alt: "Three yellow pencils and a pink eraser" },
+  { id: "lamp", name: "Desk Lamp", category: "Desk", price: 390,
+    description: "A warm adjustable lamp that is easy on your eyes at night.",
+    specs: "LED, 3 brightness levels, USB powered.", alt: "Adjustable desk lamp with a warm light" },
+  { id: "organizer", name: "Desk Organizer", category: "Desk", price: 175,
+    description: "Keep pens, scissors and clips in one place.",
+    specs: "Wood, 3 compartments.", alt: "Wooden desk organizer holding pens and a ruler" },
+  { id: "plant", name: "Mini Desk Plant", category: "Desk", price: 110,
+    description: "A small low-care artificial plant that brightens your study corner.",
+    specs: "Ceramic pot, 18 cm tall.", alt: "Small leafy plant in a terracotta pot" }
+];

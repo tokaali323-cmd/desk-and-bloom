@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product details | Desk & Bloom</title>
+  <meta name="description" content="See the price, description, specifications and delivery details of a Desk & Bloom product.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main">
+      <a class="logo" href="index.html">Desk &amp; Bloom</a>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+      <button class="menu-toggle" type="button" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" aria-current="page">Shop</a></li>
+        <li><a href="cart.html">Cart <span class="cart-count" data-cart-count>0</span></a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container section">
+      <p><a href="products.html">&larr; Back to shop</a></p>
+      <div class="detail">
+        <img id="p-image" src="images/notebook.webp" alt="" width="600" height="600">
+        <div>
+          <p class="tag" id="p-category"></p>
+          <h1 id="p-name">Product</h1>
+          <p class="price" id="p-price"></p>
+          <div class="quantity">
+            <button type="button" id="minus" aria-label="Decrease quantity">&minus;</button>
+            <output id="qty">1</output>
+            <button type="button" id="plus" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="button" class="button" id="add-detail">Add to cart</button>
+          <div class="tabs" role="tablist">
+            <button type="button" role="tab" id="tab-desc" aria-controls="panel-desc" aria-selected="true">Description</button>
+            <button type="button" role="tab" id="tab-spec" aria-controls="panel-spec" aria-selected="false">Specifications</button>
+            <button type="button" role="tab" id="tab-ship" aria-controls="panel-ship" aria-selected="false">Delivery</button>
+          </div>
+          <div role="tabpanel" id="panel-desc" aria-labelledby="tab-desc"><p id="p-desc"></p></div>
+          <div role="tabpanel" id="panel-spec" aria-labelledby="tab-spec" hidden><p id="p-spec"></p></div>
+          <div role="tabpanel" id="panel-ship" aria-labelledby="tab-ship" hidden><p>Delivery takes 2 to 4 working days inside Egypt. You can return unused items within 14 days.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo">Desk &amp; Bloom</p>
+        <p>Stationery that makes studying feel a little calmer.</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="checkout.html">Checkout</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <p>&copy; 2026 Desk &amp; Bloom. A student project, not a real shop.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
