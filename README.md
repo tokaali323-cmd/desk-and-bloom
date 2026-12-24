@@ -27,3 +27,7 @@ Download the project and open `index.html` in a browser. No installation is need
 
 ## Credits
 The illustrations were made for this project. Built with help from an AI assistant (Claude).
+
+
+## Author
+Toka Ali
