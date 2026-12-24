@@ -1,6 +1,6 @@
 // All products of the shop. To add a product, add one more object here.
 const PRODUCTS = [
-  { id: "notebook", name: "Dotted Notebook", category: "Notebooks", price: 120,
+  { id: "notebook", name: "Dotted Notebook", category: "Notebooks", price: 200,
     description: "A hardcover notebook with dotted pages for notes, diagrams and plans.",
     specs: "A5 size, 192 pages, 100 gsm paper.", alt: "Green hardcover notebook with an elastic band" },
   { id: "planner", name: "Weekly Planner", category: "Notebooks", price: 95,
